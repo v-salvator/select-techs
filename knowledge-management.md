@@ -6,6 +6,13 @@ Note-taking, personal knowledge bases, and tools for organizing information.
 
 <!-- Add entries below using the format in _template.md. Newest first. -->
 
+### [marketingskills](https://github.com/coreyhaines31/marketingskills)
+`status: watching` · `tags: agent-skill, marketing, cro, seo, copywriting, growth` · added 2026-11
+
+A collection of AI agent skills by Corey Haines (@coreyhaines31) for marketing tasks. The README describes it as built for technical marketers and founders who want AI coding agents to help with conversion optimization, copywriting, SEO, analytics, and growth engineering, and says it works with Claude Code, OpenAI Codex, Cursor, Windsurf, and any agent that supports the [Agent Skills spec](https://agentskills.io). The README groups skills across conversion optimization (`cro` and related), copy and email, SEO and discovery including `ai-seo` (described there as AEO, GEO, and LLMO), measurement and testing (`ab-testing`), and growth engineering, with `product-marketing` as a foundation the other skills read first.
+**Why I care:** Ready-made marketing skill files an agent can load — CRO, copy, SEO/GEO, email, experiments — instead of restating that context in every chat.
+**Notes:** Shared by [Whyanlate｜數據驅動營銷 (@goldfishbrainmarketing)](https://www.threads.com/@goldfishbrainmarketing/post/DgUOt1uESPS) (no stills), who is not the repo owner. The post cites 63,216 GitHub stars and says that figure is higher than many publicly listed SaaS companies' repos. It describes a set of marketing skill files for AI agents covering CRO, copywriting, SEO, GEO, email, and growth experiments, argues that the project caught on because it turns marketing knowledge into something installable, and adds that whether this can replace consultants is a separate question, but that knowledge is already moving from "content" to "an asset." The link card showed about 63k stars, about 9k forks, and 91 contributors. GitHub showed 63,264 stars (and 9,244 forks) as of 2026-11-29 (Asia/Taipei). The README confirms those topic areas (including `ai-seo` for GEO) and lists 53 skills as of the same date. Recommended install from the README: `npx skills add coreyhaines31/marketingskills`. Site: <https://marketing-skills.com>. MIT (Copyright 2025 Corey Haines), confirmed in the repo `LICENSE`. Not tested.
+
 ### [social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills)
 `status: watching` · `tags: agent-skill, social-media, research, comments, ads` · added 2026-11
 
