@@ -6,6 +6,19 @@ Design work to look at and learn from: layouts, color, typography, and branding.
 
 <!-- Add entries below using the format in _template.md. Newest first. -->
 
+### [Girl with sunglasses](https://www.threads.com/@pupupu.926/post/DghokABkrhJ)
+`status: watching` · `tags: illustration, portrait, character, sunglasses` · added 2026-11
+
+A close-up character illustration by PU (@pupupu.926). The post text is "Girl with sunglasses 🕶️". A pale girl with straight white hair and blunt bangs looks slightly downward; she has blue eyes, a white face mask, and black rectangular sunglasses worn low on the face so the eyes stay visible, against a black garment and a dark ground.
+**Why I care:** A tight crop that holds the face in a cool, almost monochrome field — white hair and pale skin, a flush of pink at the cheeks and mouth, and the black glasses sitting just below the eyes.
+**Notes:** No prompt, model, or tool is named in the post, and no license is stated. The post does not say how the image was made. The author's bio describes the account as "somewhere between dreams and reality. traditional skills, new tools. graphic art · illustration · visual play." Posted in the Art Threads community. No author continuations and no outbound links. All 1 source image shown. Not tested.
+
+<p>
+  <img src="assets/design-references/pupupu-girl-with-sunglasses-1.webp" width="200" alt="Close-up illustration of a pale girl with straight white hair and blunt bangs, blue eyes, a white face mask, and black rectangular sunglasses worn low on the face, in a black high-neck garment against a dark ground">
+</p>
+
+<sub>All 1 images from [@pupupu.926's post](https://www.threads.com/@pupupu.926/post/DghokABkrhJ).</sub>
+
 ### [A brand is not a logo](https://www.threads.com/@alvarodiazds_/post/Df-T97BAF0I)
 `status: watching` · `tags: branding, typography, layout, video` · added 2026-11
 
