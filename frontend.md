@@ -6,6 +6,26 @@ UI frameworks, component libraries, styling, and build tools.
 
 <!-- Add entries below using the format in _template.md. Newest first. -->
 
+### [10 design skills](https://x.com/Nona_xai/status/2128508139502972993)
+`status: watching` · `tags: agent-skill, ui, design, typography, animation, diagrams, claude-code` · added 2026-11
+
+A list of ten GitHub agent skills for design — visual taste, layout, motion, diagrams, and cloning a site — shared by Nona (@Nona_xai), who teaches AI tools at IAPROACTIV. The long post opens "¿Las páginas web que creas con IA siempre quedan feas?" and says these skills "acumulan más de 640.000 estrellas en GitHub," to be given directly to an AI (especially Claude Code) to improve its design taste. Nona is the sharer, not the author of the repos.
+**Why I care:** A compact list of skills aimed at raising the floor of AI-built UI, instead of only restating "make it less generic" in a prompt.
+**Notes:** From [Nona's X post](https://x.com/Nona_xai/status/2128508139502972993) (2026-12-03 23:14 Asia/Taipei). Media is a 7-second video only; no stills. No author continuations. Star counts in the post are the post's figures; GitHub counts below were checked on 2026-12-05 (Asia/Taipei). The post's "más de 640.000" is slightly above the 638.8K you get by adding its ten listed figures; the ten repos totaled 649,174 stars when checked. Each repo is MIT or Apache 2.0 as noted.
+
+1. **[Hallmark](https://github.com/Nutlope/hallmark)** — Hassan El Mghari (@Nutlope). The README calls it "A design skill for Claude Code, Codex, Cursor and OpenCode that refuses to look AI-generated" and says it is "Made by Together AI." The site ([usehallmark.com](https://www.usehallmark.com/)) says free and open source, MIT. LICENSE: MIT (Copyright 2026 Hallmark contributors). Post: 64.6K stars; GitHub: 66,781.
+2. **[UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — Next Level Builder. The README and site ([uupm.cc](https://www.uupm.cc/)) describe a design-intelligence skill covering UI styles, color palettes, type pairings, and UX guidance across several stacks. The site calls it open source; no separate paid plan was stated on the pages checked. LICENSE: MIT (Copyright 2024 Next Level Builder). Post: 157.1K; GitHub: 158,659.
+3. **[Taste Skill](https://github.com/Leonxlnx/taste-skill)** — Leon Lin (@Leonxlnx). Art direction, reference images, and a browser check. The site ([tasteskill.dev](https://www.tasteskill.dev/)) says it is free and open source under MIT, with no API key or token. LICENSE: MIT (Copyright 2026 Leonxlnx). Post: 124.3K; GitHub: 125,529.
+4. **[Scroll World](https://github.com/oso95/scroll-world)** — cyw (@oso95). Repo description: "A skill that turn any brand into a scrollable 3D world landing page." No product site listed. LICENSE: MIT (Copyright 2026 cyw). Post: 11.2K; GitHub: 11,534.
+5. **[Jakub's Skills](https://github.com/jakubkrehel/skills)** — Jakub Krehel. "A collection of agent skills that help you build great interfaces." Site: [jakub.kr/skills](https://jakub.kr/skills). LICENSE: MIT (Copyright 2026 Jakub Krehel). Post: 13.2K; GitHub: 13,535.
+6. **[Frontend Slides](https://github.com/zarazhangrui/frontend-slides)** — Zara Zhang. "Create beautiful slides on the web using a coding agent's frontend skills." LICENSE: MIT (Copyright 2025 Zara Zhang). Post: 33.4K; GitHub: 33,759.
+7. **[Diagram Design](https://github.com/cathrynlavery/diagram-design)** — Cathryn Lavery. README: 54 diagram types as self-contained HTML + SVG. The site ([diagramdesign.dev](https://diagramdesign.dev)) says open source, MIT; its "17k+ stars" badge did not match GitHub (79,068) when checked. The "54 types" claim matches the README. LICENSE: MIT (Copyright 2025 Cathryn Lavery). Post: 77.2K; GitHub: 79,068.
+8. **[Archify](https://github.com/tt-a1i/archify)** — GitHub user [tt-a1i](https://github.com/tt-a1i) (no display name on the profile). Turns ideas or a codebase into interactive diagrams or a one-page answer. Site: [archify.si](https://archify.si). LICENSE: Apache 2.0 (standard Apache text; no filled-in copyright name). Post: 102.2K; GitHub: 103,304.
+9. **[AI Website Cloner](https://github.com/JCodesMore/ai-website-cloner-template)** — GitHub user [JCodesMore](https://github.com/JCodesMore) (no display name on the profile). "Clone any website with one command using AI coding agents." The listed homepage is a Discord invite. LICENSE: MIT (Copyright 2025 JCodesMore). Post: 40.2K; GitHub: 40,593.
+10. **[Google Stitch Skills](https://github.com/google-labs-code/stitch-skills)** — Google Labs Code. The README calls it a collection of agent skills and plugins for [Google Stitch](https://stitch.withgoogle.com), used with the Stitch MCP server (a Stitch API key is required). The post calls it Google's official design-skills library; the repo is published under `google-labs-code` and is documented against official Stitch MCP. LICENSE: Apache 2.0 (standard Apache text; no filled-in copyright name). Post: 15.4K; GitHub: 16,412. Stitch product pricing was not verified here.
+
+Not tested.
+
 ### [primitive-first-design](https://github.com/daniellee-ux/primitive-first-design)
 `status: watching` · `tags: agent-skill, product-design, primitives, claude-code, codex` · added 2026-11
 

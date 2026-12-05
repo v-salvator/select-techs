@@ -6,6 +6,23 @@ Image models, prompts, skills, and tools you can generate with. Designs with no 
 
 <!-- Add entries below using the format in _template.md. Newest first. -->
 
+### [Rikyū](https://rikyu.ai/)
+`status: watching` · `tags: logo, geometric, ai-design, mcp, vector` · added 2026-11
+
+An AI design tool by Kaisei Suzuki (@kaiseisuzuk) that builds logos and other brand work from a text description. The site titles itself "Rikyū: The AI design tool that takes design off your plate" and says it covers logos, ads, print, websites, apps, 3D, and video. Shared by Anthony Chen (@z.c_0810), founder of motiarc.ai, who writes that unlike typical AI image generation it "直接用「幾何圖形去構造 Logo」" — constructing a mark from circles, lines, and geometry from a short description.
+**Why I care:** The construction-sheet stills (grids, circles, and a finished mark) look closer to a design-tool workflow than a flat image dump, which is the distinction Chen is pointing at.
+**Notes:** From [Chen's Threads post](https://www.threads.com/@z.c_0810/post/Db7KrUkE6vw) (Threads date 2026-08-11; post datetime 2026-08-12T03:10Z, which is 2026-08-12 11:10 Asia/Taipei). The post links https://rikyu.ai/design/logos, which returned 404 when checked on 2026-12-05 (Asia/Taipei); the live site is [rikyu.ai](https://rikyu.ai/). Chen is the sharer: the [Terms of Service](https://rikyu.ai/terms) (effective 2026-07-20) name Kaisei Suzuki as the provider, the footer is "© 2026 Rikyū," and the site's X link is [@kaiseisuzuk](https://x.com/kaiseisuzuk). Nothing on the Rikyū pages checked names Chen or motiarc.ai. motiarc.ai itself could not be loaded (TLS error). In a pinned continuation Chen writes "可以接MCP，不消耗額度喔." The site does confirm MCP: the homepage says "Design from your AI, over MCP. Works with Claude, Codex and Cursor," and `https://rikyu.ai/mcp` responds as a JSON-RPC MCP endpoint (POST). MCP integration is listed as included on Pro and Max and not included on Free. The site and terms do not say that MCP use skips credit consumption; that claim is Chen's. Pricing on the homepage (USD, checked 2026-12-05, Asia/Taipei): Free $0/month with 1,000 credits at sign-up (no commercial use, no MCP); Pro $20/month with 16,000 credits (commercial use and MCP included); Max $50/month with 48,000 credits (same); top-ups $1 per 600 credits, valid 180 days, usable with any plan. Terms Article 7 restricts the Free plan to noncommercial use and allows commercial use on "Basic, Pro, and Max" — a Basic plan is not listed on the current pricing table. Article 10: sign-up credits do not expire; monthly paid credits do not roll over. No open-source license; the terms are a commercial service agreement under Japanese law. Privacy-policy contact: [hello@rikyu.ai](mailto:hello@rikyu.ai). First 5 of 6 stills shown (the post also has a video and a sixth still of the 表情筋 logo, not saved). Not tested.
+
+<p>
+  <img src="assets/image-generation/zc0810-rikyu-1.webp" width="155" alt="Construction sheet with a Rikyū mark: overlapping compass circles and radiating lines on a grid form a circular winged-horse crest, with a small finished pegasus logo and a Japanese CONCEPT note at the bottom">
+  <img src="assets/image-generation/zc0810-rikyu-2.webp" width="155" alt="Finished dark-olive pegasus logo in a broken circle on a cream ground, one wing spread and a foreleg raised">
+  <img src="assets/image-generation/zc0810-rikyu-3.webp" width="155" alt="Construction sheet with a Rikyū mark: a grid of circles and lines forms a roaring lion on a rock, with a small finished logo and an English CONCEPT note at the bottom">
+  <img src="assets/image-generation/zc0810-rikyu-4.webp" width="155" alt="Finished dark-olive lion logo on a cream ground, standing on a low block with its head turned back in a roar">
+  <img src="assets/image-generation/zc0810-rikyu-5.webp" width="155" alt="Construction sheet with a Rikyū mark: dense geometric lines form a vertical three-character seal, with a small 表情筋 wordmark and a Japanese CONCEPT note at the bottom">
+</p>
+
+<sub>First 5 of 6 stills from [@z.c_0810's post](https://www.threads.com/@z.c_0810/post/Db7KrUkE6vw).</sub>
+
 ### [Spiral staircase vector storybook prompt](https://www.threads.com/@stanislava_ai_mode/post/Df6asDPDCEV)
 `status: watching` · `tags: prompt, illustration, vector, architecture, staircase, storybook` · added 2026-11
 
