@@ -6,6 +6,19 @@ Design work to look at and learn from: layouts, color, typography, and branding.
 
 <!-- Add entries below using the format in _template.md. Newest first. -->
 
+### [Grainy gradients for designers](https://www.threads.com/@vantasupplyhq/post/Dg8h-xojL81)
+`status: watching` · `tags: gradients, grain, motion, video, backgrounds, asset-library` · added 2026-11
+
+A post by VANTA SUPPLY (@vantasupplyhq) with a carousel of 3 videos. The post text is "Grainy gradients for designers." The account's bio is "A library of animated visuals for your next project."
+**Why I care:** Grainy gradient backgrounds presented for designers, from an account that describes itself as a library of animated visuals.
+**Notes:** From [VANTA SUPPLY's post](https://www.threads.com/@vantasupplyhq/post/Dg8h-xojL81) (posted 2026-12-14 22:30 UTC, which is 2026-12-15 06:30 Asia/Taipei). No thumbnail saved (source is video only; no stills). No outbound links and no author continuations; replies were praise only. Site checked 2026-12-15 (Asia/Taipei):
+- **Site:** the Threads profile links [vanta.supply](https://vanta.supply/), titled "Vanta Supply · Animated visuals and website backgrounds", which describes itself as "A library of animated visuals for your next project" and invites visitors to "Browse the vault of video, live interactive code and stills." Its vault lists five collections: Materials, Filament, Shaders, Particles, and Gradients (marked New, "Slow gradients drawn live in code").
+- **Gradients:** the [Gradients page](https://vanta.supply/vault/gradients) is headed "Grainy gradients that move." and says "Pick a structure and a colour, set the grain and how much it moves, then take it as an image, code or a prompt." It lists "12 structures" and "Code and images", and shows "Copy the code with Pro".
+- **Pricing:** a free account is offered ("Join for free"), and the Gradients page says "Free visuals from every collection." [Vanta Pro](https://vanta.supply/pricing) covers "Every collection, every format, and everything added later." The site's pricing script sets Pro at $27 billed quarterly, $72 billed yearly, and Lifetime at a $149 founder price, then $249. A Black Friday sale shown on the site (40% off Yearly, code BLACK40) ended 2026-12-01.
+- **Licence:** the [licence](https://vanta.supply/licence) (last updated 13 December 2026) says pieces may be used "in your own work and your clients', on as many projects as you like, no credit needed. Just don't sell or give away the pieces themselves." It covers free pieces too, and says Vanta Supply keeps the copyright.
+- **Maker:** the [terms](https://vanta.supply/terms) say "Vanta Supply is a one-person studio run by Danny Stuart, based in the UK."
+Nothing checked shows it to be an AI image generator; the pages checked describe a library of visuals, with separate free tools such as a 3D Shape Generator. Not tested.
+
 ### [Ski clothing shop](https://www.threads.com/@filatov.design/post/Dg8B8iYAP6r)
 `status: watching` · `tags: web-design, e-commerce, scroll-animation, landing-page, ai-built, video` · added 2026-11
 
