@@ -6,6 +6,26 @@ Design work to look at and learn from: layouts, color, typography, and branding.
 
 <!-- Add entries below using the format in _template.md. Newest first. -->
 
+### [YUCCA GLORIOSA — Surface Design 1/2](https://www.threads.com/@linagliani/post/Dg9wv_JCEqd)
+`status: watching` · `tags: surface-design, pattern, botanical, illustration, interiors, home-decor` · added 2026-11
+
+A four-image botanical surface-design series by LINA GLIANI (@linagliani). The post text is "YUCCA GLORIOSA / Surface Design 1/2". The pattern shows large cream and pale blue-green leaves with red-orange flowers along green stems, on a black ground, with a fine speckled, print-like texture. The images are:
+1. The pattern on its own, filling the frame on black.
+2. The pattern on a cushion and a draped throw on a brown leather and chrome armchair, beside a stone side table with a cream vase of white bell-shaped flowers, books, and a red bowl; text at the upper right reads "LORENA TORRADO STUDIO / LINA GLIANI Collection".
+3. The pattern on a large rug in a bright living room, with a cream bouclé sofa holding a matching cushion and a black-and-white circle-pattern cushion, a round stone coffee table, books, and a red bowl.
+4. The pattern as a large wall mural in a sunlit room with an arched window, a worn brown leather armchair, a wooden table with a clay jug of white flowers, a pendant lamp, and bookshelves.
+**Why I care:** One dark botanical pattern carried across a cushion, throw, rug, and wall mural, showing how a single surface design reads on different home-decor pieces.
+**Notes:** From [LINA GLIANI's post](https://www.threads.com/@linagliani/post/Dg9wv_JCEqd) (posted 2026-12-15 09:58 UTC, which is 2026-12-15 17:58 Asia/Taipei). Threads labels the post "AI content". The author's bio reads "FASHION & INTERIORS / Fashion Illustration · Surface Design Wall Collection / By Lorena Torrado". The author's [continuation](https://www.threads.com/@linagliani/post/Dg9w-HLCEZW) contains only hashtags, including #LorenaTorradoStudio. No prompt, model, or tool is named, and no license is stated. No outbound links, and no replies from other users. All 4 source images shown. Not tested.
+
+<p>
+  <img src="assets/design-references/linagliani-yucca-gloriosa-1.webp" width="155" alt="Botanical pattern of large cream and pale blue-green leaves with red-orange flowers on green stems, on a black ground">
+  <img src="assets/design-references/linagliani-yucca-gloriosa-2.webp" width="155" alt="The leaf pattern on a cushion and draped throw on a brown leather and chrome armchair, beside a stone side table with a cream vase of white flowers, books, and a red bowl, with text reading LORENA TORRADO STUDIO / LINA GLIANI Collection">
+  <img src="assets/design-references/linagliani-yucca-gloriosa-3.webp" width="155" alt="The leaf pattern on a large rug in a bright living room with a cream bouclé sofa, patterned cushions, and a round stone coffee table">
+  <img src="assets/design-references/linagliani-yucca-gloriosa-4.webp" width="155" alt="The leaf pattern as a large wall mural in a sunlit room with an arched window, a brown leather armchair, a wooden table with a clay jug of white flowers, and bookshelves">
+</p>
+
+<sub>All 4 images from [@linagliani's post](https://www.threads.com/@linagliani/post/Dg9wv_JCEqd).</sub>
+
 ### [Grainy gradients for designers](https://www.threads.com/@vantasupplyhq/post/Dg8h-xojL81)
 `status: watching` · `tags: gradients, grain, motion, video, backgrounds, asset-library` · added 2026-11
 
