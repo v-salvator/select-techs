@@ -25,6 +25,13 @@ No license is stated in the post; the site's Web Systems FAQ says sites may be u
 
 <sub>The 1 image from [@filatov.design's continuation](https://www.threads.com/@filatov.design/post/Dg8Mwv6AKvD): the author's screenshot of his Cold Motion prompt-collection page with its Prompt Builder, not the ski shop itself. The post's demo video is not shown.</sub>
 
+### [another direction](https://www.threads.com/@dakshaswal/post/Dg7WblrDq7I)
+`status: watching` · `tags: motion, video` · added 2026-11
+
+A carousel of 3 videos by Daksh Aswal (@dakshaswal). The post text is "another direction".
+**Why I care:** Another motion piece from the same author as "dither experiments", kept as a visual reference; the post itself gives no further description.
+**Notes:** From [Daksh Aswal's post](https://www.threads.com/@dakshaswal/post/Dg7WblrDq7I) (posted 2026-12-14 11:30 UTC, which is 2026-12-14 19:30 Asia/Taipei). No thumbnail saved (source is video only; no stills). No prompt, model, or tool is named in the post, and no license is stated. No outbound links and no author continuations. Same author as the "dither experiments" entry (a carousel of 3 videos captioned "dither experiments"), which is in open [PR #67](https://github.com/v-salvator/select-techs/pull/67) and not yet on main. The author did not state that this post belongs to the dither series. In the replies, @mykeycc asks whether the visuals are code generated or hand done; no visible answer. Not tested.
+
 ### [A brand is not a logo](https://www.threads.com/@alvarodiazds_/post/Df-T97BAF0I)
 `status: watching` · `tags: branding, typography, layout, video` · added 2026-11
 
