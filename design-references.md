@@ -25,6 +25,28 @@ No license is stated in the post; the site's Web Systems FAQ says sites may be u
 
 <sub>The 1 image from [@filatov.design's continuation](https://www.threads.com/@filatov.design/post/Dg8Mwv6AKvD): the author's screenshot of his Cold Motion prompt-collection page with its Prompt Builder, not the ski shop itself. The post's demo video is not shown.</sub>
 
+### [blue](https://www.threads.com/@rainnnaana/post/Dg7pQxVlGOR)
+`status: watching` · `tags: illustration, portrait, blue, light, shadow` · added 2026-11
+
+A seven-image series of blue portrait illustrations by 雨晴 (@rainnnaana). The post text is "blue". The first five images are close-ups of faces in blue, cream, and white, several of them crossed by a hard-edged band of light or a block of shadow:
+1. A person with a dark bob and bangs, eyes lowered, face and body rendered almost entirely in deep blue, set against a pale, speckled cream wall on the left with a vertical edge between them.
+2. A profile facing left, the face left mostly white, with a broad diagonal band of blue shade across the forehead and a blue ground behind, on textured paper.
+3. A profile facing right with pale skin, blue eyes, and dark curly hair, crossed by a diagonal band of pale light, against a flat blue ground.
+4. A profile facing left with a blue eye, lit by a diagonal white band across the eye and nose, with blue hair and a blue ground.
+5. A front-facing face with bright blue eyes on a cream ground, cut by a horizontal band across the eyes; below it the lower face is in blue, with a thin torn-paper-like white line across the mouth, and the bottom of the image is solid blue.
+**Why I care:** A consistent blue-and-cream portrait language in which a single sharp band of light or shadow slices across each face, giving the series a graphic, poster-like rhythm.
+**Notes:** From [雨晴's post](https://www.threads.com/@rainnnaana/post/Dg7pQxVlGOR) (posted 2026-12-14 14:15 UTC, which is 2026-12-14 22:15 Asia/Taipei), tagged "Blue". No prompt, model, or tool is named in the post, and no license is stated. The author's bio says only "aiart", so the post does not establish how the images were made. No outbound links, no author continuations, and no replies when captured. First 5 of 7 source images shown. Not tested.
+
+<p>
+  <img src="assets/design-references/rainnnaana-blue-1.webp" width="155" alt="Close-up of a person with a dark bob and bangs, eyes lowered, rendered almost entirely in deep blue, beside a pale speckled cream wall on the left">
+  <img src="assets/design-references/rainnnaana-blue-2.webp" width="155" alt="Profile facing left with a mostly white face, a broad diagonal band of blue shade across the forehead, and a textured blue ground behind">
+  <img src="assets/design-references/rainnnaana-blue-3.webp" width="155" alt="Profile facing right with pale skin, blue eyes, and dark curly hair, crossed by a diagonal band of pale light against a flat blue ground">
+  <img src="assets/design-references/rainnnaana-blue-4.webp" width="155" alt="Profile facing left with a blue eye, lit by a diagonal white band across the eye and nose, with blue hair and a blue ground">
+  <img src="assets/design-references/rainnnaana-blue-5.webp" width="155" alt="Front-facing face with bright blue eyes on cream, cut by a horizontal band across the eyes, the lower face in blue with a thin white line across the mouth, and solid blue below">
+</p>
+
+<sub>First 5 of 7 images from [@rainnnaana's post](https://www.threads.com/@rainnnaana/post/Dg7pQxVlGOR).</sub>
+
 ### [another direction](https://www.threads.com/@dakshaswal/post/Dg7WblrDq7I)
 `status: watching` · `tags: motion, video` · added 2026-11
 
