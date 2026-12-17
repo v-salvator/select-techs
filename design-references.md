@@ -6,6 +6,127 @@ Design work to look at and learn from: layouts, color, typography, and branding.
 
 <!-- Add entries below using the format in _template.md. Newest first. -->
 
+### [YUCCA GLORIOSA — Surface Design 1/2](https://www.threads.com/@linagliani/post/Dg9wv_JCEqd)
+`status: watching` · `tags: surface-design, pattern, botanical, illustration, interiors, home-decor` · added 2026-11
+
+A four-image botanical surface-design series by LINA GLIANI (@linagliani). The post text is "YUCCA GLORIOSA / Surface Design 1/2". The pattern shows large cream and pale blue-green leaves with red-orange flowers along green stems, on a black ground, with a fine speckled, print-like texture. The images are:
+1. The pattern on its own, filling the frame on black.
+2. The pattern on a cushion and a draped throw on a brown leather and chrome armchair, beside a stone side table with a cream vase of white bell-shaped flowers, books, and a red bowl; text at the upper right reads "LORENA TORRADO STUDIO / LINA GLIANI Collection".
+3. The pattern on a large rug in a bright living room, with a cream bouclé sofa holding a matching cushion and a black-and-white circle-pattern cushion, a round stone coffee table, books, and a red bowl.
+4. The pattern as a large wall mural in a sunlit room with an arched window, a worn brown leather armchair, a wooden table with a clay jug of white flowers, a pendant lamp, and bookshelves.
+**Why I care:** One dark botanical pattern carried across a cushion, throw, rug, and wall mural, showing how a single surface design reads on different home-decor pieces.
+**Notes:** From [LINA GLIANI's post](https://www.threads.com/@linagliani/post/Dg9wv_JCEqd) (posted 2026-12-15 09:58 UTC, which is 2026-12-15 17:58 Asia/Taipei). Threads labels the post "AI content". The author's bio reads "FASHION & INTERIORS / Fashion Illustration · Surface Design Wall Collection / By Lorena Torrado". The author's [continuation](https://www.threads.com/@linagliani/post/Dg9w-HLCEZW) contains only hashtags, including #LorenaTorradoStudio. No prompt, model, or tool is named, and no license is stated. No outbound links, and no replies from other users. All 4 source images shown. Not tested.
+
+<p>
+  <img src="assets/design-references/linagliani-yucca-gloriosa-1.webp" width="155" alt="Botanical pattern of large cream and pale blue-green leaves with red-orange flowers on green stems, on a black ground">
+  <img src="assets/design-references/linagliani-yucca-gloriosa-2.webp" width="155" alt="The leaf pattern on a cushion and draped throw on a brown leather and chrome armchair, beside a stone side table with a cream vase of white flowers, books, and a red bowl, with text reading LORENA TORRADO STUDIO / LINA GLIANI Collection">
+  <img src="assets/design-references/linagliani-yucca-gloriosa-3.webp" width="155" alt="The leaf pattern on a large rug in a bright living room with a cream bouclé sofa, patterned cushions, and a round stone coffee table">
+  <img src="assets/design-references/linagliani-yucca-gloriosa-4.webp" width="155" alt="The leaf pattern as a large wall mural in a sunlit room with an arched window, a brown leather armchair, a wooden table with a clay jug of white flowers, and bookshelves">
+</p>
+
+<sub>All 4 images from [@linagliani's post](https://www.threads.com/@linagliani/post/Dg9wv_JCEqd).</sub>
+
+### [Grainy gradients for designers](https://www.threads.com/@vantasupplyhq/post/Dg8h-xojL81)
+`status: watching` · `tags: gradients, grain, motion, video, backgrounds, asset-library` · added 2026-11
+
+A post by VANTA SUPPLY (@vantasupplyhq) with a carousel of 3 videos. The post text is "Grainy gradients for designers." The account's bio is "A library of animated visuals for your next project."
+**Why I care:** Grainy gradient backgrounds presented for designers, from an account that describes itself as a library of animated visuals.
+**Notes:** From [VANTA SUPPLY's post](https://www.threads.com/@vantasupplyhq/post/Dg8h-xojL81) (posted 2026-12-14 22:30 UTC, which is 2026-12-15 06:30 Asia/Taipei). No thumbnail saved (source is video only; no stills). No outbound links and no author continuations; replies were praise only. Site checked 2026-12-15 (Asia/Taipei):
+- **Site:** the Threads profile links [vanta.supply](https://vanta.supply/), titled "Vanta Supply · Animated visuals and website backgrounds", which describes itself as "A library of animated visuals for your next project" and invites visitors to "Browse the vault of video, live interactive code and stills." Its vault lists five collections: Materials, Filament, Shaders, Particles, and Gradients (marked New, "Slow gradients drawn live in code").
+- **Gradients:** the [Gradients page](https://vanta.supply/vault/gradients) is headed "Grainy gradients that move." and says "Pick a structure and a colour, set the grain and how much it moves, then take it as an image, code or a prompt." It lists "12 structures" and "Code and images", and shows "Copy the code with Pro".
+- **Pricing:** a free account is offered ("Join for free"), and the Gradients page says "Free visuals from every collection." [Vanta Pro](https://vanta.supply/pricing) covers "Every collection, every format, and everything added later." The site's pricing script sets Pro at $27 billed quarterly, $72 billed yearly, and Lifetime at a $149 founder price, then $249. A Black Friday sale shown on the site (40% off Yearly, code BLACK40) ended 2026-12-01.
+- **Licence:** the [licence](https://vanta.supply/licence) (last updated 13 December 2026) says pieces may be used "in your own work and your clients', on as many projects as you like, no credit needed. Just don't sell or give away the pieces themselves." It covers free pieces too, and says Vanta Supply keeps the copyright.
+- **Maker:** the [terms](https://vanta.supply/terms) say "Vanta Supply is a one-person studio run by Danny Stuart, based in the UK."
+Nothing checked shows it to be an AI image generator; the pages checked describe a library of visuals, with separate free tools such as a 3D Shape Generator. Not tested.
+
+### [Ski clothing shop](https://www.threads.com/@filatov.design/post/Dg8B8iYAP6r)
+`status: watching` · `tags: web-design, e-commerce, scroll-animation, landing-page, ai-built, video` · added 2026-11
+
+A scroll-driven ski clothing shop demo by Daniil (Daniil Filatov, @filatov.design), shown in one video. The post text is "I built a ski clothing shop where you shop the outfit while the skier is riding / scroll and she skis from a studio into the Alps, day to night, while each piece she wears is pinned on her with its price. / full prompt and source code in my library and through MCP". A pinned continuation says "Grab the image prompt + full website prompt here filatov.design" and "Plus, get access to 500+ high-quality, art-directed prompts for your creative projects", and links [filatov.design](https://filatov.design/).
+**Why I care:** A scroll-driven shop concept where the product pins ride on a moving skier, useful as a reference for e-commerce pages that sell through motion rather than a static product grid.
+**Notes:** From [Daniil's post](https://www.threads.com/@filatov.design/post/Dg8B8iYAP6r) (posted 2026-12-14 17:51 UTC, which is 2026-12-15 01:51 Asia/Taipei). The demo itself is video only and was not saved; the description above uses only the author's words. The one saved still, from the author's continuation, is a screenshot of his Cold Motion page with a Prompt Builder, not the ski shop. Site checked 2026-12-15 (Asia/Taipei):
+- **The shop:** [filatov.design](https://filatov.design/) calls itself "My curated prompt library for AI visuals that actually work". Its [Web Systems](https://filatov.design/sites) are described as "Complete, art-directed websites. Copy one prompt and rebuild the site 1:1 in Claude Code, Codex or Framer Agent." The [SCHUSS](https://filatov.design/sites/schuss) Web System (marked Pro) matches the post's description: "An après-ski shop where the cursor folds the rider into a tuck and the scroll sends her down an Alpine run, with every piece she wears pinned on her and sold beside the film." Its section notes say "One scroll from studio to Alps, noon to night" and "Six pieces, one per screen of scroll, with pose-tracked pins on the moving skier". The page lists a [live demo](https://demo.filatov.design/schuss/), an Agent prompt for Claude Code and Codex (Vite + TypeScript, full source), a hosted media kit, and a source-code download of the reference build. The post does not name SCHUSS; the match is based on these descriptions.
+- **Cold Motion:** the continuation's screenshot matches [Cold Motion](https://filatov.design/collections/cold-motion), an image-prompt collection described as "Collection of retro winter sports fashion editorials.", with Model Seedream 5.5, Category Realistic, and Resolution 2K. Its prompt cards show "Unlock all prompts". It is a collection of image prompts, separate from the website.
+- **Pricing:** the site lists Visual Collections at $15/month ("400+ prompts in 40+ collections") and Collections + Web Systems at a launch price of $59 (normally $79) every 3 months or $199 (normally $249) a year, "launch price until December 31". The MCP page says a free account can "Search the whole library, free prompts and free websites".
+- **MCP:** the site offers an [MCP plugin](https://filatov.design/mcp) "for Claude, ChatGPT and Codex", with seven read-only tools (`search_library`, `get_prompt`, `build_prompt`, `get_collection`, `list_web_systems`, `get_web_system`, `whoami`) and plugin source at [filatovdesign/filatov-design-plugin](https://github.com/filatovdesign/filatov-design-plugin). Access follows the account's plan: the Everything plan adds "every Web System, built from its source".
+- **Author's claims:** "500+ high-quality, art-directed prompts" is the author's figure; the site says "400+ prompts in 40+ collections". "Full prompt and source code in my library and through MCP" is the author's claim; the site does offer website prompts, source downloads, and MCP access to Web Systems, but these are paid Pro items except for the free systems.
+No license is stated in the post; the site's Web Systems FAQ says sites may be used in client work but reselling the prompts or sites as templates is not allowed. Replies visible on the post were praise only. Not tested.
+
+<p>
+  <img src="assets/design-references/filatov-ski-shop-1.webp" width="400" alt="Screenshot of the Cold Motion collection page on filatov.design: a dark panel titled Cold Motion with a row of studio photos of models in retro winter sportswear and skis or snowboards, collection text, and Model Seedream 5.5, Category Realistic, Resolution 2K, above the start of a Prompt Builder">
+</p>
+
+<sub>The 1 image from [@filatov.design's continuation](https://www.threads.com/@filatov.design/post/Dg8Mwv6AKvD): the author's screenshot of his Cold Motion prompt-collection page with its Prompt Builder, not the ski shop itself. The post's demo video is not shown.</sub>
+
+### [blue](https://www.threads.com/@rainnnaana/post/Dg7pQxVlGOR)
+`status: watching` · `tags: illustration, portrait, blue, light, shadow` · added 2026-11
+
+A seven-image series of blue portrait illustrations by 雨晴 (@rainnnaana). The post text is "blue". The first five images are close-ups of faces in blue, cream, and white, several of them crossed by a hard-edged band of light or a block of shadow:
+1. A person with a dark bob and bangs, eyes lowered, face and body rendered almost entirely in deep blue, set against a pale, speckled cream wall on the left with a vertical edge between them.
+2. A profile facing left, the face left mostly white, with a broad diagonal band of blue shade across the forehead and a blue ground behind, on textured paper.
+3. A profile facing right with pale skin, blue eyes, and dark curly hair, crossed by a diagonal band of pale light, against a flat blue ground.
+4. A profile facing left with a blue eye, lit by a diagonal white band across the eye and nose, with blue hair and a blue ground.
+5. A front-facing face with bright blue eyes on a cream ground, cut by a horizontal band across the eyes; below it the lower face is in blue, with a thin torn-paper-like white line across the mouth, and the bottom of the image is solid blue.
+**Why I care:** A consistent blue-and-cream portrait language in which a single sharp band of light or shadow slices across each face, giving the series a graphic, poster-like rhythm.
+**Notes:** From [雨晴's post](https://www.threads.com/@rainnnaana/post/Dg7pQxVlGOR) (posted 2026-12-14 14:15 UTC, which is 2026-12-14 22:15 Asia/Taipei), tagged "Blue". No prompt, model, or tool is named in the post, and no license is stated. The author's bio says only "aiart", so the post does not establish how the images were made. No outbound links, no author continuations, and no replies when captured. First 5 of 7 source images shown. Not tested.
+
+<p>
+  <img src="assets/design-references/rainnnaana-blue-1.webp" width="155" alt="Close-up of a person with a dark bob and bangs, eyes lowered, rendered almost entirely in deep blue, beside a pale speckled cream wall on the left">
+  <img src="assets/design-references/rainnnaana-blue-2.webp" width="155" alt="Profile facing left with a mostly white face, a broad diagonal band of blue shade across the forehead, and a textured blue ground behind">
+  <img src="assets/design-references/rainnnaana-blue-3.webp" width="155" alt="Profile facing right with pale skin, blue eyes, and dark curly hair, crossed by a diagonal band of pale light against a flat blue ground">
+  <img src="assets/design-references/rainnnaana-blue-4.webp" width="155" alt="Profile facing left with a blue eye, lit by a diagonal white band across the eye and nose, with blue hair and a blue ground">
+  <img src="assets/design-references/rainnnaana-blue-5.webp" width="155" alt="Front-facing face with bright blue eyes on cream, cut by a horizontal band across the eyes, the lower face in blue with a thin white line across the mouth, and solid blue below">
+</p>
+
+<sub>First 5 of 7 images from [@rainnnaana's post](https://www.threads.com/@rainnnaana/post/Dg7pQxVlGOR).</sub>
+
+### [another direction](https://www.threads.com/@dakshaswal/post/Dg7WblrDq7I)
+`status: watching` · `tags: motion, video` · added 2026-11
+
+A carousel of 3 videos by Daksh Aswal (@dakshaswal). The post text is "another direction".
+**Why I care:** Another motion piece from the same author as "dither experiments", kept as a visual reference; the post itself gives no further description.
+**Notes:** From [Daksh Aswal's post](https://www.threads.com/@dakshaswal/post/Dg7WblrDq7I) (posted 2026-12-14 11:30 UTC, which is 2026-12-14 19:30 Asia/Taipei). No thumbnail saved (source is video only; no stills). No prompt, model, or tool is named in the post, and no license is stated. No outbound links and no author continuations. Same author as the "dither experiments" entry (a carousel of 3 videos captioned "dither experiments"), which is in open [PR #67](https://github.com/v-salvator/select-techs/pull/67) and not yet on main. The author did not state that this post belongs to the dither series. In the replies, @mykeycc asks whether the visuals are code generated or hand done; no visible answer. Not tested.
+
+### [dither experiments](https://www.threads.com/@dakshaswal/post/Dg4xo-IkWOh)
+`status: watching` · `tags: dither, motion, video` · added 2026-11
+
+Dither experiments by Daksh Aswal (@dakshaswal), posted as a carousel of 3 videos. The post text is "dither experiments".
+**Why I care:** A set of motion pieces labeled as dither experiments, kept as a visual reference for dithered motion work.
+**Notes:** From [Daksh Aswal's post](https://www.threads.com/@dakshaswal/post/Dg4xo-IkWOh) (posted 2026-12-13 19:30 Asia/Taipei). No thumbnail saved (source is video only; no stills). No prompt, model, or tool is named in the post, and no license is stated. No outbound links and no author continuations. A reply from another user claims the work was copied from @teknosis_sis; this is unverified. Not tested.
+
+### [Meta 官方剛發布：怎麼在 Threads 讓貼文爆紅！](https://www.threads.com/@poonce_official/post/DgsAfaokb5O)
+`status: watching` · `tags: infographic, social-media, threads, algorithm, typography, layout` · added 2026-11
+
+A six-slide Traditional Chinese infographic carousel by PoOnce (@poonce_official), presented as a breakdown of Meta's official guidance on how Threads recommends posts. The cover, on a dark ground with a thin radar-style line graphic, reads "Meta 官方剛發布 怎麼在 Threads 讓貼文爆紅！" and "親口攤開演算法 4 條鐵律 (6 圖直接存)", with an index of three questions. The following slides use a shared template — a red "RULE 0N" label and slide counter at the top, a bold two-line headline with the second line in red, a diagram, and a footer crediting "SOURCE Meta 官方 Threads 指南" — alternating cream and dark grounds: RULE 01 "回覆＝獨立貼文" (a before/after of a reply buried under the main post vs. fanning out to non-followers' For You feeds), RULE 02 "For You 排序邏輯" (a chronological Following timeline vs. a "PREDICTION MODEL AI 個人化預測" box fed by positive and negative signals), RULE 03 "留言品質決定曝光" ("LOW SIGNAL" canned replies such as 「+1」 vs. "HIGH SIGNAL" replies that add experience, a different angle, or an example), and RULE 04 "主題聚焦" (a scattered topic network vs. a focused one, with "興趣 > 追蹤數").
+**Why I care:** A clean editorial infographic system — consistent header, red-accented headlines, before/after diagrams, and a source footer — that turns a long platform article into a swipeable set of rules.
+**Notes:** PoOnce is the sharer; the underlying explanation is Meta's. The post does not say who designed the infographic. PoOnce's bio markets its own creator social-media tool (IG auto-DM, cross-platform scheduling, posting via Claude). The post has no outbound links; the slides show "about.fb.com/news" only as source text. The source appears to be Meta's newsroom post [Learn How to Make Your Posts Go Further on Threads](https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/) (dated December 7, 2026), checked 2026-12-08 (Asia/Taipei). Compared with that article:
+- **Matches:** replies are "posts in their own right" and can be recommended to people who follow neither the replier nor the original author; Threads predicts how a person might respond (liking, replying, saving, sharing, following, time spent, scrolling past), and also predicts skipping, hiding, or muting; it values replies that add "a useful detail," "a firsthand experience," or "a different point of view"; it advises being specific, since "a post that resonates with a small, interested audience can be recommended more widely," and using a relevant community or topic tag.
+- **PoOnce adds or overstates:** the post's "90% 經營者完全做反" figure is PoOnce's own; Meta gives no such figure. Meta does not use scoring language — the "罐頭附和 = 零分" / "推進討論 = 高分" labels are PoOnce's framing of Meta's preference for replies that move the conversation forward. Meta does not describe the Following feed as a pure chronological timeline, and it does not say predictions decide the For You feed entirely; it says "these predictions, together with other signals, help decide." Meta does not say follower count matters less than interest ("興趣 > 追蹤數"). The cover's "爆紅" ("go viral") framing is stronger than Meta's title, and Meta closes by saying it "can't promise that any individual post will reach a particular number of people." PoOnce's continuation advice to move half of one's time into writing replies is PoOnce's own tip.
+First 5 of 6 source images shown (slide 6/6, which the footer of slide 5 points to as 「每天怎麼做」, was not saved). No prompt, model, or tool for making the infographic is named, and no license is stated. Not tested.
+
+<p>
+  <img src="assets/design-references/poonce-threads-algorithm-infographic-1.webp" width="155" alt="Dark cover slide headed 01 / 06: large white and red headline 怎麼在 Threads 讓貼文爆紅！ with a thin radar-style line graphic, and an index of three questions">
+  <img src="assets/design-references/poonce-threads-algorithm-infographic-2.webp" width="155" alt="Cream slide RULE 01 回覆＝獨立貼文: before/after diagram comparing a reply buried under the main post with a reply fanning out to three non-followers' For You feeds">
+  <img src="assets/design-references/poonce-threads-algorithm-infographic-3.webp" width="155" alt="Cream slide RULE 02 For You 排序邏輯: a chronological Following timeline beside a dark PREDICTION MODEL AI 個人化預測 box fed by positive and negative signals">
+  <img src="assets/design-references/poonce-threads-algorithm-infographic-4.webp" width="155" alt="Dark slide RULE 03 留言品質決定曝光: LOW SIGNAL canned replies such as +1 above three HIGH SIGNAL reply types, and a boxed note about a first wave of reach from a small group">
+  <img src="assets/design-references/poonce-threads-algorithm-infographic-5.webp" width="155" alt="Cream slide RULE 04 主題聚焦: a scattered topic network labeled SCATTERED above a focused red hub-and-spoke network labeled FOCUSED, and a banner reading 興趣 > 追蹤數">
+</p>
+
+<sub>First 5 of 6 images from [@poonce_official's post](https://www.threads.com/@poonce_official/post/DgsAfaokb5O).</sub>
+
+### [Girl with sunglasses](https://www.threads.com/@pupupu.926/post/DghokABkrhJ)
+`status: watching` · `tags: illustration, portrait, character, sunglasses` · added 2026-11
+
+A close-up character illustration by PU (@pupupu.926). The post text is "Girl with sunglasses 🕶️". A pale girl with straight white hair and blunt bangs looks slightly downward; she has blue eyes, a white face mask, and black rectangular sunglasses worn low on the face so the eyes stay visible, against a black garment and a dark ground.
+**Why I care:** A tight crop that holds the face in a cool, almost monochrome field — white hair and pale skin, a flush of pink at the cheeks and mouth, and the black glasses sitting just below the eyes.
+**Notes:** No prompt, model, or tool is named in the post, and no license is stated. The post does not say how the image was made. The author's bio describes the account as "somewhere between dreams and reality. traditional skills, new tools. graphic art · illustration · visual play." Posted in the Art Threads community. No author continuations and no outbound links. All 1 source image shown. Not tested.
+
+<p>
+  <img src="assets/design-references/pupupu-girl-with-sunglasses-1.webp" width="200" alt="Close-up illustration of a pale girl with straight white hair and blunt bangs, blue eyes, a white face mask, and black rectangular sunglasses worn low on the face, in a black high-neck garment against a dark ground">
+</p>
+
+<sub>All 1 images from [@pupupu.926's post](https://www.threads.com/@pupupu.926/post/DghokABkrhJ).</sub>
+
 ### [A brand is not a logo](https://www.threads.com/@alvarodiazds_/post/Df-T97BAF0I)
 `status: watching` · `tags: branding, typography, layout, video` · added 2026-11
 
