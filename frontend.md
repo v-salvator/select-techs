@@ -6,6 +6,27 @@ UI frameworks, component libraries, styling, and build tools.
 
 <!-- Add entries below using the format in _template.md. Newest first. -->
 
+### [Oversight Supply](https://supply.madebyoversight.com/)
+`status: watching` · `tags: templates, sections, react, components, webflow, framer, claude, design-assets` · added 2026-11
+
+A commercial library by Oversight Studio (OversightStudio, LLC) of website templates, interactive sections, and React components, with copy-into-Claude (and Cursor, v0) prompts plus Webflow and Framer versions. Official site: [supply.madebyoversight.com](https://supply.madebyoversight.com/).
+**Why I care:** One catalog that covers full templates, isolated sections, and dashboard-style React components, with AI-builder paste as a first-class path — useful when I want a starting structure rather than a moodboard.
+**Notes:** Shared in Oversight Studio's own Threads post, ["Kill the slop."](https://www.threads.com/@oversightstudio/post/DgfLbWNiTkn) (@oversightstudio), which lists three Supply pages: [70+ interactive web sections](https://supply.madebyoversight.com/sections), [170+ website templates for Claude](https://supply.madebyoversight.com/?collection=all), and [300 React components](https://supply.madebyoversight.com/components). Counts in the post are the post's figures. When checked on 2026-12-04 (Asia/Taipei), the site listed **196 templates**, **70 sections** (41 free to copy, 29 Pro), and **300 React components** (30 free with an account) — so the template count is higher than the post's "170+", the section count is 70 rather than "70+", and the component count matches. The studio marketing site still said "180+ Templates" on the same day. Pricing (USD, from the [pricing page](https://supply.madebyoversight.com/pricing)): Sections $15/month (every Pro section + 1 template credit); Sections + Templates $39/month (Pro sections, all 300 components, 3 template credits); Lifetime $499 once (full catalog). Unlocked templates stay yours after cancel; unused monthly credits do not roll over. A separate Video skills plan is $9.99/month or $79.99/year. License is commercial: personal and client projects are allowed; no redistribution, resale, or account sharing; reuse of one template across multiple projects is not confirmed. Footer copyright: © 2026 OversightStudio, LLC. No open-source license. Same studio also makes [Shipframe](#shipframe). Video-only source post; no stills. Not tested.
+
+### [Shipframe](https://getshipframe.com)
+`status: watching` · `tags: app-store, screenshots, ios, android, browser-tool` · added 2026-11
+
+A browser tool by Oversight Studio for turning raw app screenshots into App Store and Google Play sets (themes, device frames, every store size in one ZIP). Official site: [getshipframe.com](https://getshipframe.com).
+**Why I care:** Store screenshot production is usually a Figma slog; a device-local, theme-based exporter is a faster path when shipping a build.
+**Notes:** Listed in the same Oversight Studio ["Kill the slop."](https://www.threads.com/@oversightstudio/post/DgfLbWNiTkn) post as "App Store & Play Store screenshots." The site footer states "© 2026 Oversight Studio. Shipframe is a product of Oversight Studio," and Pro checkout is on Oversight's Lemon Squeezy page — so this is Oversight's own product, not a third-party rec. Pricing from the site: free to try (every theme and feature; export one size with a "Made with Shipframe" watermark); Pro is $19 one-time, no subscription, watermark removed, every store size in one ZIP, 14-day money-back. Renders in the browser; the site says unreleased screens never leave the device. 16 themes (3 color variants each) and sizes including iPhone 6.9″, iPhone Duo, iPad 13″, Android phone and tablet. No open-source license. Related to the same studio's [Oversight Supply](#oversight-supply). Video-only source post; no stills. Not tested.
+
+### [Lucide](https://lucide.dev)
+`status: watching` · `tags: icons, svg, open-source, react` · added 2026-11
+
+A community-made open-source SVG icon toolkit ([lucide.dev](https://lucide.dev); repo [lucide-icons/lucide](https://github.com/lucide-icons/lucide)). Official description: "Beautiful & consistent icon toolkit made by the community."
+**Why I care:** A widely packaged, tree-shakeable icon set with a consistent stroke style — a default I can drop into UI work without inventing a custom set.
+**Notes:** Listed as "1,500+ clean open-source icons" in Oversight Studio's ["Kill the slop."](https://www.threads.com/@oversightstudio/post/DgfLbWNiTkn) post; Lucide is not an Oversight product. The 1,500+ figure is the post's count. When checked on 2026-12-04 (Asia/Taipei), lucide.dev (v1.86.0) showed **2,166 icons** in the search field, and the GitHub repo description said "2000+ vector (svg) files." ISC License, confirmed in the repo `LICENSE` (Copyright 2026 Lucide Icons and Contributors); the file also notes that some icons are derived from Feather. GitHub API lists the license as "Other" because of that extra attribution block, but the license text itself is ISC; the site footer says "Released under the ISC License." GitHub showed 26,250 stars as of 2026-12-04 (Asia/Taipei). Maintained by the Lucide community (site lists Eric Fennis as creator & maintainer). Related to [PulsoIcon](#pulsoicon) in this file, an animated library that can replace lucide-react. Not tested.
+
 ### [primitive-first-design](https://github.com/daniellee-ux/primitive-first-design)
 `status: watching` · `tags: agent-skill, product-design, primitives, claude-code, codex` · added 2026-11
 
@@ -137,7 +158,7 @@ A design prompt library for landing pages: browse templates and sections, copy t
 
 Animated icon library with 9,955 icons, each with hand-written motion that plays on hover or focus. Drop-in replacement for lucide-react (same component names and props). Also supports Vue, Svelte, Jetpack Compose (Android), and SwiftUI (iOS/macOS). Tree-shakeable; respects reduced motion.
 **Why I care:** Micro-animations that ship with the icon instead of needing custom work per icon. The lucide-react compatibility means switching is a one-line import change.
-**Notes:** ISC license; includes icons built on Lucide (ISC), Tabler (MIT), Iconoir (MIT), Phosphor (MIT), and brand logos drawn after Simple Icons (CC0). Brand logos remain trademarks of their owners. Not tested. Docs: <https://pulsoicon.com/docs>. Playground: <https://pulsoicon.com/playground>.
+**Notes:** ISC license; includes icons built on Lucide (ISC), Tabler (MIT), Iconoir (MIT), Phosphor (MIT), and brand logos drawn after Simple Icons (CC0). Brand logos remain trademarks of their owners. Related to [Lucide](#lucide) in this file, the community icon toolkit Pulso can stand in for. Not tested. Docs: <https://pulsoicon.com/docs>. Playground: <https://pulsoicon.com/playground>.
 
 ### [apple-design (emilkowalski/skills)](https://github.com/emilkowalski/skills/tree/main/skills/apple-design)
 `status: watching` · `tags: agent-skill, animation, springs, gestures, interaction-design, typography, a11y, drawer, sheet, drag, swipe` · added 2026-10 · updated 2026-11
