@@ -6,6 +6,13 @@ Design work to look at and learn from: layouts, color, typography, and branding.
 
 <!-- Add entries below using the format in _template.md. Newest first. -->
 
+### [dither experiments](https://www.threads.com/@dakshaswal/post/Dg4xo-IkWOh)
+`status: watching` · `tags: dither, motion, video` · added 2026-11
+
+Dither experiments by Daksh Aswal (@dakshaswal), posted as a carousel of 3 videos. The post text is "dither experiments".
+**Why I care:** A set of motion pieces labeled as dither experiments, kept as a visual reference for dithered motion work.
+**Notes:** From [Daksh Aswal's post](https://www.threads.com/@dakshaswal/post/Dg4xo-IkWOh) (posted 2026-12-13 19:30 Asia/Taipei). No thumbnail saved (source is video only; no stills). No prompt, model, or tool is named in the post, and no license is stated. No outbound links and no author continuations. A reply from another user claims the work was copied from @teknosis_sis; this is unverified. Not tested.
+
 ### [Meta 官方剛發布：怎麼在 Threads 讓貼文爆紅！](https://www.threads.com/@poonce_official/post/DgsAfaokb5O)
 `status: watching` · `tags: infographic, social-media, threads, algorithm, typography, layout` · added 2026-11
 
