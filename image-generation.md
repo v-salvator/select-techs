@@ -6,6 +6,83 @@ Image models, prompts, skills, and tools you can generate with. Designs with no 
 
 <!-- Add entries below using the format in _template.md. Newest first. -->
 
+### [ChatGPT photo-enhancement prompts (讓照片更好看)](https://www.threads.com/@bibi._.0614/post/DgM9j4PmB7j)
+`status: watching` · `tags: prompt, photo-enhancement, color-grade, chatgpt` · added 2026-11
+
+Photo-enhancement prompts by 陳熏凝 | 平面設計 (@bibi._.0614), whose bio is 設計 × AI × 教學. The post text is "分享五個可以讓照片更好看的ChatGPT提示詞". The author names ChatGPT as the tool. Only two of the five prompts appear in the author's thread, recorded verbatim below: [Prompt 01](https://www.threads.com/@bibi._.0614/post/DgM9jxWmNm8) asks for a realistic high-end DSLR look with a cinematic Lightroom-style grade, and to change nothing in the scene; [Prompt 03](https://www.threads.com/@bibi._.0614/post/DgM9r5QmPUN) asks for a natural grade at "iPhone 18 Pro Smart HDR" level that still looks like a real photo. The stills are side-by-side before/after comparisons of the same photographs.
+**Why I care:** Practical grading recipes that keep the original subject, framing, and camera angle — one pushed toward a contrasty cinematic DSLR look, the other toward a cleaner natural-phone grade.
+**Notes:** The post announces five ChatGPT prompts; only Prompt 01 and Prompt 03 are in the author's thread. In a [reply](https://www.threads.com/@bibi._.0614/post/DgNa5XcmK-q), the author says the per-photo prompts are in a quoted post by @pb_design_lab (URL not captured); the other three prompts were not in this thread and are not recorded here. The "ChatGPT", "Lightroom 風格", and "iPhone 18 Pro Smart HDR" wording is recorded as stated by the author / in the prompt text, not independently verified. The original post is not labeled AI content. No sref, license, or external URL is stated. Needs an uploaded photo. First 5 of 12 source images shown; they are the author's before/after comparisons. Not tested.
+
+<details>
+<summary>Prompt 01</summary>
+
+```
+請將這張照片轉換成令人驚豔、超寫實的高階專業單眼相機（DSLR）照片，搭配高級的電影感調色。請套用濃郁鮮明的色彩、深沉自然的對比、極度銳利清晰的細節、強化的質感紋理、平衡的 HDR 光線、鮮豔的天空、翠綠飽滿的綠色、溫暖的亮部與乾淨的暗部。打造高級的 Lightroom 風格成品，具備出色的清晰度、動態範圍與自然的景深層次。讓畫面具有強烈的視覺衝擊、色彩繽紛，看起來像專業拍攝，但不顯得人工或過度修圖。保留原本的主體、人物特徵、物件、構圖與相機角度。不要新增或移除任何東西。
+```
+
+</details>
+
+<details>
+<summary>Prompt 03</summary>
+
+```
+請套用濃郁自然的調色，呈現深邃的綠色、溫暖的黃金時刻亮部、乾淨的藍天、準確的膚色，以及柔和的中性陰影，沒有橘色或黃色偏色。請將動態範圍、局部對比、質感與細節提升到 iPhone 18 Pro Smart HDR 的效果，同時保持完全照片級寫實。請照這張圖原本的樣子交付，而不是 AI 生成的藝術作品。
+```
+
+</details>
+
+<p>
+  <img src="assets/image-generation/bibi-photo-enhancement-1.webp" width="155" alt="Side-by-side before and after of a cyclist on a small cream bike under an overpass on a green bike lane; the after has richer green, warmer light, and a stronger shadow">
+  <img src="assets/image-generation/bibi-photo-enhancement-2.webp" width="155" alt="Side-by-side before and after of a porter carrying a load down stairs marked CẦU THANG SỐ 13; the after is a warmer golden grade">
+  <img src="assets/image-generation/bibi-photo-enhancement-3.webp" width="155" alt="Side-by-side before and after of concrete highway piers under an overpass labeled AP8; the after has deeper teal structure and a clearer blue sky">
+  <img src="assets/image-generation/bibi-photo-enhancement-4.webp" width="155" alt="Side-by-side before and after of a motorcyclist riding beside the sea at sunset; the after has a richer orange sky and sharper contrast">
+  <img src="assets/image-generation/bibi-photo-enhancement-5.webp" width="155" alt="Side-by-side before and after of two cyclists crossing a city street; the after is a warmer golden-hour grade with deeper shadows">
+</p>
+
+<sub>First 5 of 12 images from [@bibi._.0614's post](https://www.threads.com/@bibi._.0614/post/DgM9j4PmB7j); these are the author's before/after comparisons.</sub>
+
+### [Silent geometries prompt](https://www.threads.com/@p2nda/post/DgNF6_ElUyv)
+`status: watching` · `tags: prompt, illustration, modernist, geometry, figure, animal` · added 2026-11
+
+A template prompt by Edson Pires (@p2nda), a photographer, art director, and motion designer. The post text is "Silent geometries. Prompt in comment 📄. Made with GPT image 2.6". Slot in `[HUMAN]`, `[ANIMAL]`, `[SETTING]`, `[OUTFIT]`, `[SCENERY]`, and `[COLORS]`. The stills are modernist figurative illustrations of a person with an animal, built from elongated silhouettes, overlapping geometric planes, arches, and circular forms on a warm ivory ground, with a small "prompt by @p2nda" signature in each image.
+**Why I care:** A tighter, more architectural cousin of the same author's earlier human-and-animal template — this one uses solid black shapes, ivory space, and one chromatic accent instead of translucent ink washes. Related to [Ethereal human-animal composition prompt](#ethereal-human-animal-composition-prompt).
+**Notes:** Threads labels the post and the continuation as AI content. The author states it was "Made with GPT image 2.6" (unverified model wording). No sref, license, or external URL is stated. The full prompt is in a continuation comment, recorded verbatim below. The prompt specifies a 4:5 aspect ratio and asks for a tiny "prompt by @p2nda" signature in the scene. First 5 of 8 source images shown. Not tested.
+
+<details>
+<summary>Full prompt</summary>
+
+```
+Sophisticated modernist figurative illustration featuring [HUMAN] accompanied by one [ANIMAL] in [SETTING].
+
+Single vertical composition built from elegant elongated silhouettes, overlapping geometric planes, asymmetrical arches, circular forms, and flowing ribbon-like shapes.
+
+The human is rendered through highly simplified yet recognizable facial geometry, delicate almond-shaped eyes, precise minimal features, sculptural hair contours, and refined proportions. Clothing: [OUTFIT], interpreted as broad flat color planes with graceful linear details.
+
+The animal shares exactly the same visual language: elegant stylized anatomy, recognizable species-specific silhouette, expressive minimal eyes, selective fine-line detailing, and carefully balanced proportions.
+
+Environment: [SCENERY], reduced to precise architectural silhouettes, ornamental linework, delicate botanical drawing, and layered abstract geometry.
+
+Strict harmonious palette: [COLORS]. Dominant warm ivory space, substantial solid-black shapes, restrained muted intermediate tones, and one carefully positioned chromatic accent.
+
+Ultra-fine black ink contours, hairline architectural guides, subtle translucent overlapping shapes, occasional delicate metallic-beige lines, matte pigment surfaces, and understated fine-paper texture.
+
+Exceptional negative-space control, rhythmic shape relationships, refined asymmetrical balance, sophisticated modernist editorial illustration, and quiet poetic atmosphere.
+
+Tiny signature “prompt by @p2nda” integrated into scene. 4:5
+```
+
+</details>
+
+<p>
+  <img src="assets/image-generation/p2nda-silent-geometries-1.webp" width="155" alt="White-haired woman in a black-and-ivory robe beside a pink blobfish in a sailor cap, with teal geometric water, arches, and a small sailboat">
+  <img src="assets/image-generation/p2nda-silent-geometries-2.webp" width="155" alt="Elderly white-haired man in a grey coat and rust-red scarf by a lake, with a large-eyed brown-striped bird on the railing, a white house, and a sailboat under a pale moon">
+  <img src="assets/image-generation/p2nda-silent-geometries-3.webp" width="155" alt="Red-haired woman in a long black coat and rust scarf standing in an arched modernist plaza with a spotted hyena and a coral sun">
+  <img src="assets/image-generation/p2nda-silent-geometries-4.webp" width="155" alt="Long silver-haired man in glasses and a black coat with a red panel, a honey badger on a ledge, and a pale geometric arch">
+  <img src="assets/image-generation/p2nda-silent-geometries-5.webp" width="155" alt="Purple-bobbed woman in a black robe with a sugar glider on her arm, a steaming teacup, and overlapping lavender circles">
+</p>
+
+<sub>First 5 of 8 images from [@p2nda's post](https://www.threads.com/@p2nda/post/DgNF6_ElUyv).</sub>
+
 ### [Spiral staircase vector storybook prompt](https://www.threads.com/@stanislava_ai_mode/post/Df6asDPDCEV)
 `status: watching` · `tags: prompt, illustration, vector, architecture, staircase, storybook` · added 2026-11
 
@@ -688,7 +765,7 @@ A prompt by @ammiamia_ that turns an uploaded photo into a 3:4 poetic printed po
 
 A template prompt by Edson Pires (@p2nda) for ethereal fine-art compositions: a human figure with an animal companion, both rendered in translucent ink washes and flowing silhouettes on luminous ivory paper. Slot in `[HUMAN]`, `[ANIMAL]`, `[SETTING]`, `[ACTION]`, `[OUTFIT]`, `[MOTIF]`, and `[COLORS]`.
 **Why I care:** The prompt's palette ratios (65% ivory negative space, 20% transparent pigment, 10% charcoal silhouette, 5% gold light) and material vocabulary (organza, sheer silk, folded translucent paper) give specific control over the ethereal look. Embeds the creator's signature in the image.
-**Notes:** Author states "Made with GPT image 2.6" (unverified model wording). No license visible. The [full prompt](https://www.threads.com/@p2nda/post/DfeTX6ymxqN) is in the continuation post. Not tested.
+**Notes:** Author states "Made with GPT image 2.6" (unverified model wording). No license visible. The [full prompt](https://www.threads.com/@p2nda/post/DfeTX6ymxqN) is in the continuation post. Same author as the later [Silent geometries prompt](#silent-geometries-prompt), a related human-and-animal template in a modernist geometric style instead of translucent ink washes. Not tested.
 
 <details>
 <summary>Full prompt</summary>
