@@ -13,6 +13,39 @@ Dither experiments by Daksh Aswal (@dakshaswal), posted as a carousel of 3 video
 **Why I care:** A set of motion pieces labeled as dither experiments, kept as a visual reference for dithered motion work.
 **Notes:** From [Daksh Aswal's post](https://www.threads.com/@dakshaswal/post/Dg4xo-IkWOh) (posted 2026-12-13 19:30 Asia/Taipei). No thumbnail saved (source is video only; no stills). No prompt, model, or tool is named in the post, and no license is stated. No outbound links and no author continuations. A reply from another user claims the work was copied from @teknosis_sis; this is unverified. Not tested.
 
+### [Meta 官方剛發布：怎麼在 Threads 讓貼文爆紅！](https://www.threads.com/@poonce_official/post/DgsAfaokb5O)
+`status: watching` · `tags: infographic, social-media, threads, algorithm, typography, layout` · added 2026-11
+
+A six-slide Traditional Chinese infographic carousel by PoOnce (@poonce_official), presented as a breakdown of Meta's official guidance on how Threads recommends posts. The cover, on a dark ground with a thin radar-style line graphic, reads "Meta 官方剛發布 怎麼在 Threads 讓貼文爆紅！" and "親口攤開演算法 4 條鐵律 (6 圖直接存)", with an index of three questions. The following slides use a shared template — a red "RULE 0N" label and slide counter at the top, a bold two-line headline with the second line in red, a diagram, and a footer crediting "SOURCE Meta 官方 Threads 指南" — alternating cream and dark grounds: RULE 01 "回覆＝獨立貼文" (a before/after of a reply buried under the main post vs. fanning out to non-followers' For You feeds), RULE 02 "For You 排序邏輯" (a chronological Following timeline vs. a "PREDICTION MODEL AI 個人化預測" box fed by positive and negative signals), RULE 03 "留言品質決定曝光" ("LOW SIGNAL" canned replies such as 「+1」 vs. "HIGH SIGNAL" replies that add experience, a different angle, or an example), and RULE 04 "主題聚焦" (a scattered topic network vs. a focused one, with "興趣 > 追蹤數").
+**Why I care:** A clean editorial infographic system — consistent header, red-accented headlines, before/after diagrams, and a source footer — that turns a long platform article into a swipeable set of rules.
+**Notes:** PoOnce is the sharer; the underlying explanation is Meta's. The post does not say who designed the infographic. PoOnce's bio markets its own creator social-media tool (IG auto-DM, cross-platform scheduling, posting via Claude). The post has no outbound links; the slides show "about.fb.com/news" only as source text. The source appears to be Meta's newsroom post [Learn How to Make Your Posts Go Further on Threads](https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/) (dated December 7, 2026), checked 2026-12-08 (Asia/Taipei). Compared with that article:
+- **Matches:** replies are "posts in their own right" and can be recommended to people who follow neither the replier nor the original author; Threads predicts how a person might respond (liking, replying, saving, sharing, following, time spent, scrolling past), and also predicts skipping, hiding, or muting; it values replies that add "a useful detail," "a firsthand experience," or "a different point of view"; it advises being specific, since "a post that resonates with a small, interested audience can be recommended more widely," and using a relevant community or topic tag.
+- **PoOnce adds or overstates:** the post's "90% 經營者完全做反" figure is PoOnce's own; Meta gives no such figure. Meta does not use scoring language — the "罐頭附和 = 零分" / "推進討論 = 高分" labels are PoOnce's framing of Meta's preference for replies that move the conversation forward. Meta does not describe the Following feed as a pure chronological timeline, and it does not say predictions decide the For You feed entirely; it says "these predictions, together with other signals, help decide." Meta does not say follower count matters less than interest ("興趣 > 追蹤數"). The cover's "爆紅" ("go viral") framing is stronger than Meta's title, and Meta closes by saying it "can't promise that any individual post will reach a particular number of people." PoOnce's continuation advice to move half of one's time into writing replies is PoOnce's own tip.
+First 5 of 6 source images shown (slide 6/6, which the footer of slide 5 points to as 「每天怎麼做」, was not saved). No prompt, model, or tool for making the infographic is named, and no license is stated. Not tested.
+
+<p>
+  <img src="assets/design-references/poonce-threads-algorithm-infographic-1.webp" width="155" alt="Dark cover slide headed 01 / 06: large white and red headline 怎麼在 Threads 讓貼文爆紅！ with a thin radar-style line graphic, and an index of three questions">
+  <img src="assets/design-references/poonce-threads-algorithm-infographic-2.webp" width="155" alt="Cream slide RULE 01 回覆＝獨立貼文: before/after diagram comparing a reply buried under the main post with a reply fanning out to three non-followers' For You feeds">
+  <img src="assets/design-references/poonce-threads-algorithm-infographic-3.webp" width="155" alt="Cream slide RULE 02 For You 排序邏輯: a chronological Following timeline beside a dark PREDICTION MODEL AI 個人化預測 box fed by positive and negative signals">
+  <img src="assets/design-references/poonce-threads-algorithm-infographic-4.webp" width="155" alt="Dark slide RULE 03 留言品質決定曝光: LOW SIGNAL canned replies such as +1 above three HIGH SIGNAL reply types, and a boxed note about a first wave of reach from a small group">
+  <img src="assets/design-references/poonce-threads-algorithm-infographic-5.webp" width="155" alt="Cream slide RULE 04 主題聚焦: a scattered topic network labeled SCATTERED above a focused red hub-and-spoke network labeled FOCUSED, and a banner reading 興趣 > 追蹤數">
+</p>
+
+<sub>First 5 of 6 images from [@poonce_official's post](https://www.threads.com/@poonce_official/post/DgsAfaokb5O).</sub>
+
+### [Girl with sunglasses](https://www.threads.com/@pupupu.926/post/DghokABkrhJ)
+`status: watching` · `tags: illustration, portrait, character, sunglasses` · added 2026-11
+
+A close-up character illustration by PU (@pupupu.926). The post text is "Girl with sunglasses 🕶️". A pale girl with straight white hair and blunt bangs looks slightly downward; she has blue eyes, a white face mask, and black rectangular sunglasses worn low on the face so the eyes stay visible, against a black garment and a dark ground.
+**Why I care:** A tight crop that holds the face in a cool, almost monochrome field — white hair and pale skin, a flush of pink at the cheeks and mouth, and the black glasses sitting just below the eyes.
+**Notes:** No prompt, model, or tool is named in the post, and no license is stated. The post does not say how the image was made. The author's bio describes the account as "somewhere between dreams and reality. traditional skills, new tools. graphic art · illustration · visual play." Posted in the Art Threads community. No author continuations and no outbound links. All 1 source image shown. Not tested.
+
+<p>
+  <img src="assets/design-references/pupupu-girl-with-sunglasses-1.webp" width="200" alt="Close-up illustration of a pale girl with straight white hair and blunt bangs, blue eyes, a white face mask, and black rectangular sunglasses worn low on the face, in a black high-neck garment against a dark ground">
+</p>
+
+<sub>All 1 images from [@pupupu.926's post](https://www.threads.com/@pupupu.926/post/DghokABkrhJ).</sub>
+
 ### [A brand is not a logo](https://www.threads.com/@alvarodiazds_/post/Df-T97BAF0I)
 `status: watching` · `tags: branding, typography, layout, video` · added 2026-11
 

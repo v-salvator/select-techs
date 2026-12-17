@@ -6,6 +6,13 @@
 
 <!-- Add entries below using the format in _template.md. Newest first. -->
 
+### [blender-skills](https://github.com/EL4CTEO/blender-skills)
+`status: watching` · `tags: agent-skill, blender, 3d, modeling, rendering, claude-code` · added 2026-11
+
+A collection of Blender agent skills by EL4CTEO. The README describes "28 tested Blender skills for AI coding agents" covering the 3D pipeline — modeling, UVs, texturing, baking, rigging, animation, clothing, hair, environments, toon, optimization, export, rendering, video, weather, simulation, and QA — and says every script is tested in a real Blender. It lists Claude Code, Codex, OpenCode, Gemini CLI, Copilot, and Cursor. A Blender MCP server is optional: with one, agents work in an open Blender; without, they run Blender in the background. Requires Blender 5.2 LTS or newer (verified on 5.3, per the README).
+**Why I care:** A way to describe a scene or asset in plain language and have an agent drive Blender through modeling, materials, lighting, and render/export, instead of writing bpy by hand for each step. Related to the same author's [fast-anything](backend.md#fast-anything).
+**Notes:** Shared by [摆烂程序媛 (@wanerfu)](https://x.com/wanerfu/status/2126893921070694721) (no stills or video), who is not the repo owner. The post says the official Blender team split modeling, materials, lighting, and rendering into 28 skills, and that after install, Claude Code or Codex can call Blender scripts from a plain-language description to build a model, set materials, light the scene, and render it. The GitHub repo is EL4CTEO/blender-skills; neither the README nor the LICENSE describes it as an official Blender Foundation project. EL4CTEO's GitHub profile bio says they open-source MCP servers and AI agent skills for Roblox and Blender. The README confirms 28 skills (including `blender-hardsurface-modeling`, `blender-pbr-materials`, `blender-lighting-lookdev`, and `blender-rendering`) and names additional hosts beyond the post (OpenCode, Gemini CLI, Copilot, Cursor). Claude Code install from the README: `/plugin marketplace add EL4CTEO/blender-skills` then `/plugin install blender-agent-skills@blender-agent-skills`. Otherwise: clone the repo and run `install/install.sh` (or `install.ps1` on Windows). Comparison: <https://el4cteo.github.io/blender-skills/comparison/>. About 3,218 GitHub stars as of 2026-11-30 (Asia/Taipei). MIT (Copyright 2026 EL4CTEO), confirmed in the repo `LICENSE`. Not tested.
+
 ### [Anatomy](https://github.com/wheresryan22/anatomy)
 `status: watching` · `tags: agent-skill, svg, isometric, webgl, interactive, claude-code` · added 2026-11
 
