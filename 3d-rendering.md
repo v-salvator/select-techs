@@ -6,6 +6,22 @@
 
 <!-- Add entries below using the format in _template.md. Newest first. -->
 
+### [TRELLIS.3](https://github.com/microsoft/TRELLIS.3)
+`status: watching` · `tags: 3d, generative-model, image-to-3d, text-to-3d, agents, microsoft-research, python, research` · added 2026-11
+
+A unified 3D generation model by Jianfeng Xiang, Sicheng Xu, Ruicheng Wang, Zelong Lv, Yue Dong, and Jiaolong Yang, from Microsoft Research, Tsinghua University, and USTC, per the [project page](https://microsoft.github.io/TRELLIS.3/). The project page describes it as a VAE-free 3D flow-matching model (a 3.88B-parameter sparse Transformer) that generates geometry directly as an explicit surface displacement field. The same model generates whole shapes, refines surfaces, edits local regions, creates separate parts, and extends scenes, so creators and agents can compose these operations. Paper: [A Unified 3D Generation Model for the Agent Era](https://arxiv.org/abs/2612.49085), arXiv:2612.49085, submitted 2026-12-30 18:43 UTC (Taipei 2026-12-31 02:43).
+**Why I care:** An agent could generate a mesh, inspect it, and change only the faulty region while keeping the rest, instead of regenerating the whole object.
+**Notes:** Source: project link shared directly by me; there is no Threads or X post. No images saved.
+- **Availability:** per the README, the repo currently provides shape-generation inference code only; the teaser's other workflows come from the technical report. Training code is not released. The README says the release of pretrained model weights "is subject to approval", and `configs/shape.json` describes only the architecture. As of 2027-01-02 I found no official TRELLIS.3 model or Space on Hugging Face, so the weights license is unverified.
+- **Inputs and outputs:** the README says it accepts up to 8 reference images of the same object (photos, clay renders, close-ups, or different angles) plus an optional text prompt, or text only; the local demo code in `app.py` allows up to 16 images. Resolutions go up to 2048³. The local demo writes `mesh.ply`, MP4s, stills, and `sample_metadata.json`. The paper lists untextured geometry as a limitation.
+- **Compared with earlier versions:** per its [README](https://github.com/microsoft/TRELLIS), the original TRELLIS generates radiance fields, 3D Gaussians, and meshes from text or images using a structured latent representation. [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) generates image-to-3D assets with full PBR materials up to 1536³, using O-Voxel and a sparse 3D VAE. The TRELLIS.3 paper says both earlier versions train separate networks for coarse occupancy and fine latent geometry, whereas one TRELLIS.3 checkpoint covers multiple tasks and scales without re-encoding between edits; its quality claims are the authors' own.
+- **Hardware:** the README requires Linux, Python 3.12, a BF16-capable NVIDIA GPU, CUDA-enabled PyTorch, a C++ compiler, and Mesa EGL for CPU rendering. It gives no minimum GPU memory; unverified. The paper says training used 16 NVIDIA B200 GPUs, which is not an inference requirement.
+- **Demo and pricing:** the project page's Demo button is disabled ("Not available"). The repo includes a local Gradio demo (`python app.py --checkpoint ...`) that needs a checkpoint. No pricing is listed; the project page calls TRELLIS.3 a research project.
+- **License:** code is MIT, copyright (c) Microsoft Corporation, confirmed in `LICENSE`. Per the README, auxiliary models are separate: Qwen3-VL-2B-Instruct ([Apache-2.0](https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct)), gated [DINOv3](https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m) (DINOv3 license), and gated [RMBG-2.0](https://huggingface.co/briaai/RMBG-2.0), whose Bria open weights the README says are for non-commercial use. The project page says its own materials are for academic and research purposes, not commercial exploitation.
+- **Repo:** created 2026-11-24 07:06 UTC (Taipei 2026-11-24 15:06); last commit 273c0ef on 2026-12-31 06:58 UTC (Taipei 2026-12-31 14:58); 784 stars as of 2027-01-02.
+
+Related 3D tools by other makers: [img2threejs](#img2threejs), an agent skill that rebuilds an object from one image as editable Three.js code rather than a generated mesh, and [blender-skills](#blender-skills), agent skills for modeling and texturing in Blender. Not tested.
+
 ### [slashfx](https://github.com/KanghyuckMoon/slashfx)
 `status: watching` · `tags: game-dev, vfx, procedural, sprite-sheet, godot, unity, rust, cli` · added 2026-11
 
