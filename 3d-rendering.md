@@ -6,6 +6,20 @@
 
 <!-- Add entries below using the format in _template.md. Newest first. -->
 
+### [slashfx](https://github.com/KanghyuckMoon/slashfx)
+`status: watching` · `tags: game-dev, vfx, procedural, sprite-sheet, godot, unity, rust, cli` · added 2026-11
+
+A procedural sword-slash effect generator by Kang_Hyuck Moon (GitHub [KanghyuckMoon](https://github.com/KanghyuckMoon)). Per the README, it draws effects in code from a blade path and element settings, without textures or a Blender scene, and exports transparent sprite sheets (flipbooks) for Unity, Godot, or anything else that can play a flipbook. It is a small CPU software renderer written in Rust, available as a command-line tool and as a [browser playground](https://moonswork.stream/slash-lab/#en); the repo also includes playback scripts and shaders for Godot 4 and Unity.
+**Why I care:** It turns a blade trajectory into a ready-to-import game effect together with hit timing, so the effect can be aligned with the attack without drawing each frame.
+**Notes:** Found via [極端工程師-Sun (@bing_sunzhi) on Threads](https://www.threads.com/@bing_sunzhi/post/DhpHhZaO5kJ) (posted 2027-01-01 06:05 UTC, which is 2027-01-01 14:05 Asia/Taipei). That post's [continuation](https://www.threads.com/@bing_sunzhi/post/DhpHkoWFQNw) credits the original source to @dextune; [DEXTUNE's post on X](https://x.com/dextune/status/2136401575505772601) (2026-12-25 10:00 UTC, which is 2026-12-25 18:00 Asia/Taipei) describes slashfx and links the repo. DEXTUNE is treated here as another sharer, since the repo and license name KanghyuckMoon as the maker. The Threads post is video only; no images saved.
+- **Paths and elements:** five built-in paths, `sweep`, `spin`, `rising`, `falling`, and `overhead`, confirming the five mentioned in the Threads post and its replies. A path is a TOML list of 3D blade positions, so it can come from the user's own sword animation. Seven built-in elements: `fire`, `water`, `lightning`, `crystal`, `light`, `poison`, and `shadow`; custom elements set traits such as glow, fluidity, and turbulence.
+- **Export:** `slashfx flipbook` writes `flipbook.png` and `flipbook.json` (grid, frames per second, size in metres, player position, and when the blade hits). The playground saves the flipbook as a zip and, per the README, does all drawing on the user's machine. Another command, `render`, writes preview sheets and optional frames. The README notes that a flipbook shows the effect from one direction and does not light the scene.
+- **Install and license:** the playground needs no install. The CLI needs Rust 1.87 or newer (`cargo install --path .` from a clone). MIT, © 2026 KanghyuckMoon; the README says the tool and what you make with it can be used in anything, including commercial games. No paid tier is listed.
+- **Repo:** created 2026-12-24 05:59 UTC (Taipei 2026-12-24 13:59); last commit 9fc671f on 2026-12-24 07:56 UTC (Taipei 2026-12-24 15:56); 170 stars as of 2027-01-02.
+- **Replies:** the Threads author suggested to @kyum226, who was struggling with slash effects, that they start with a built-in path. @ultralab.tw agreed that exporting hit timing saves manual alignment.
+
+Same Threads sharer as [img2threejs](#img2threejs). Related game sprite-sheet tool by a different maker: [nb3-pixel-character-craft](image-generation.md#nb3-pixel-character-craft), which generates pixel-art character sprites with AI for Godot and Unity, among other engines. Not tested.
+
 ### [blender-skills](https://github.com/EL4CTEO/blender-skills)
 `status: watching` · `tags: agent-skill, blender, 3d, modeling, rendering, claude-code` · added 2026-11
 
