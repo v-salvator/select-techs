@@ -6,6 +6,22 @@ Editors, motion graphics, programmatic video, and launch films.
 
 <!-- Add entries below using the format in _template.md. Newest first. -->
 
+### [OpenMontage](https://github.com/OpenMontageInc/OpenMontage)
+`status: watching` · `tags: video-production, agent-skill, claude-code, cursor, codex, ffmpeg, remotion, hyperframes, python` · added 2026-11
+
+An open-source video production system created by [calesthio](https://github.com/calesthio), now under the [OpenMontageInc](https://github.com/OpenMontageInc) GitHub organization; the older `calesthio/OpenMontage` URL redirects to the same repo. Per the README, you describe a video in plain language and an AI coding assistant handles research, scripting, voiceover, assets, music, subtitles, editing, and final composition through 12 production pipelines. The README also says the workflow asks for human approval at creative decision points.
+**Why I care:** A general end-to-end video pipeline for coding agents, with approval points between the initial idea and the final render.
+**Notes:** Shared by [刘小躺 (@lijnji364813) on X](https://x.com/lijnji364813/status/2138968731883548932) (posted 2027-01-01 12:01 UTC, which is 2027-01-01 20:01 Asia/Taipei); nothing indicates the sharer made the project. No author continuations and no quoted post. No images saved.
+- **Post claims:** the post says OpenMontage runs the whole process from one sentence; the README's approval steps qualify this. The post's "700+ Agent Skills" is written in the README as "700+ agent skill and production-knowledge files"; the README also claims 100+ tools. `pipeline_defs/` contains 12 production pipeline files, while the README table lists 11 and another README section says "10+". For a reference video, the post says it offers several ways to replicate it; the README describes analyzing it and returning 2–3 differentiated concepts.
+- **Install and requirements:** Python 3.10+, FFmpeg, Node.js (patched 22.x ≥ 22.23.4, 24.x ≥ 24.22.1, or 26.x ≥ 26.12.1), and an AI coding assistant; the README has dedicated instructions for Claude Code, Cursor, GitHub Copilot, Codex, and Windsurf. Clone the repo and run `make setup`, then open the project in the assistant.
+- **License and pricing:** AGPL-3.0, free to self-host. Per the README, it works without paid API keys, using Piper TTS, Archive.org, NASA, and Wikimedia Commons footage, local composition, and built-in subtitles. Optional paid providers include fal, Kling, Suno, ElevenLabs, and OpenAI.
+- **Desktop app:** the same team's separate [OpenMontage Studio](https://openmontage.video/) is closed source, per its [facts page](https://openmontage.video/facts/). It has a free tier, pay-as-you-go credits at $10 per 1,000, and plans at $20, $50, and $200 per month (USD plus tax). It requires signing in and runs on Windows x64 or Apple Silicon Macs with macOS 26+.
+- **Repo:** created 2026-03-29 15:23 UTC (Taipei 2026-03-29 23:23); last commit on main cdf36a0 on 2026-12-24 17:43 UTC (Taipei 2026-12-25 01:43); 92,560 stars as of 2027-01-02.
+- **Replies:** unanswered questions from @ccllccllcl about how natural the voiceover sounds and from @shending_01 about whether asset copyright is checked automatically. Automatic copyright checking is not confirmed; the official site says third-party assets keep their own licenses. @1asmop4 commented that videos from such a pipeline may all feel the same, and @ajs6888 worried about having to revise the result from scratch.
+- **Unverified:** the post's claim that it recently hit GitHub Trending (the README shows an undated trending badge), and the quality of its output.
+
+Related entries by other makers: [wallstreet-explainer](#wallstreet-explainer), a similar topic-to-video agent skill focused on finance explainer shorts; [rea-video](#rea-video), which analyzes a reference video shot by shot and outputs a remake plan; and [Remotion](#remotion), [HyperFrames](#hyperframes), and [FFmpeg](#ffmpeg), which OpenMontage uses for rendering. Not tested.
+
 ### [wallstreet-explainer](https://github.com/HeyChengC/wallstreet-explainer)
 `status: watching` · `tags: agent-skill, claude-code, short-video, motion-graphics, explainer` · added 2026-11
 
