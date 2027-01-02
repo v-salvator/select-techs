@@ -6,6 +6,58 @@
 
 <!-- Add entries below using the format in _template.md. Newest first. -->
 
+### [NeDO cloth simulation tools and 3D garment workflow prompt](https://x.com/Jackmudr/status/2139268655607332972)
+`status: watching` · `tags: 3d, blender, cloth-simulation, physics, garments, unreal-engine, agents, prompt` · added 2026-11
+
+A list by Jack (@Jackmudr) of four open-source projects around NeDO (Neural Deformable Optimizer), a learned solver for cloth and deformable-object simulation, followed by a prompt for having an AI coding agent build an automated workflow from a garment reference image to an animated 3D garment in Blender and Unreal Engine. Jack is the sharer; the makers are listed below.
+**Why I care:** Cloth simulation is a hard part of animated 3D characters, and these projects offer alternatives for both NVIDIA GPUs and Apple Silicon or CPU-only Blender setups.
+**Notes:** From [Jack's post on X](https://x.com/Jackmudr/status/2139268655607332972) (posted 2027-01-02 07:52 UTC, which is 2027-01-02 15:52 Asia/Taipei). Jack's bio describes sharing AI tools and demos. No author continuations. The post and its quoted post are video only; no images saved. Checked 2027-01-02 (Asia/Taipei); none of the four repos lists a paid plan.
+- **Quoted post:** [Ty Bach (@bachxth)](https://x.com/bachxth/status/2139145244860137520) (2027-01-01 23:42 UTC, which is 2027-01-02 07:42 Asia/Taipei) says he built a garment agent that takes a concept image, cuts flat patterns, drapes, does look development, and solves the cloth with NeDO: 3 minutes to solve a 10-second clip on an RTX 5090, with 60 fps playback in Unreal. In replies there, Ty Bach describes it as a [custom pipeline](https://x.com/bachxth/status/2139167957456736514) and says he will [try to put together a shareable repo](https://x.com/bachxth/status/2139181380525551636). The linked projects below cover the physics step; none is Ty Bach's complete garment pipeline. The performance figures are unverified.
+
+1. **[NeDO](https://github.com/zhojyu/nedo)** — by Jingyu Zhou, Chenyang Zhou, Junjie Cao (Dalian University of Technology), Miles Macklin, and Anka He Chen (NVIDIA), per the README and the [project page](https://ankachan.github.io/Projects/NeDO/) linked in the post; the repo links another [official project page](https://zhoujingyu.com/nedo/). Standalone implementation in Python with pretrained checkpoints. The project page says the model has around 110K parameters and, trained on single-layer garments, generalizes to multi-layer garments. **Apache-2.0**. The README says it was tested on Linux with an NVIDIA GPU (CUDA 12), set up with Conda; it can export a rollout as an animated Blender scene. Created 2026-11-27 10:40 UTC (Taipei 2026-11-27 18:40); last commit b857e45 on 2026-12-30 00:38 UTC (Taipei 2026-12-30 08:38); 2,995 stars as of 2027-01-02.
+2. **[NeDO Blender](https://github.com/Ni-zav/nedo-blender)** — by GitHub user [Ni-zav](https://github.com/Ni-zav). Its README says it is an independent, unofficial integration. Cloth and soft-body simulation, live playback, and baking to point caches or shape keys. **GPL-3.0-or-later**, with upstream Apache-2.0 components. Blender 4.2 or later on macOS, Windows, or Linux; runs on CPU without PyTorch or CUDA, with optional Metal on Apple Silicon and CUDA. Installed from a release ZIP through Blender's Install from Disk. Created 2026-12-07 14:51 UTC (Taipei 2026-12-07 22:51); last commit 3b1fcb2 on 2026-12-30 17:37 UTC (Taipei 2026-12-31 01:37); 375 stars as of 2027-01-02.
+3. **[NeDO Character Physics](https://github.com/sanjiayi314/nedo-character-physics)** — by GitHub user [sanjiayi314](https://github.com/sanjiayi314). A Blender add-on (v0.9.1) for two-way coupling between a rigged character's soft body and its clothing, with collision proxies, garment binding, preflight checks, and Alembic/USD export; its UI actions are also exposed through a Python API for agents. **Apache-2.0**. Blender 4.2 LTS to 5.x; Python 3.11+. The README says the full coupled NeDO solve needs NVIDIA CUDA with the upstream NeDO code and weights, or Google Colab; a lighter live preview uses WebGPU. Created 2026-12-10 08:55 UTC (Taipei 2026-12-10 16:55); last commit b6f6a50 on 2027-01-02 09:31 UTC (Taipei 2027-01-02 17:31); 56 stars as of 2027-01-02.
+4. **[Newton Blender](https://github.com/LUKE-hyungjin/newton-blender)** — by GitHub user [LUKE-hyungjin](https://github.com/LUKE-hyungjin). The README says it is an unofficial community project. Blender add-on simulating cloth with NeDO or the Newton physics engine, with live preview and baking; its README says rigid and soft bodies are planned. The Blender add-on is **GPL-3.0-or-later**; everything else is **Apache-2.0**. Apple Silicon Mac (macOS 14+, uv, Blender 4.2+), or Windows with an NVIDIA GPU (native or WSL2). Created 2026-12-07 06:01 UTC (Taipei 2026-12-07 14:01); last commit c31cf4d on 2026-12-10 04:32 UTC (Taipei 2026-12-10 12:32); 26 stars as of 2027-01-02.
+
+Jack describes a proposed six-module workflow: analyze the reference image, generate flat patterns and a 3D garment, fit it to a character, create PBR materials, solve cloth physics with NeDO, and bake to Alembic or USD for Unreal Engine 5. This breakdown and the following prompt are Jack's; the prompt is reproduced verbatim below.
+
+<details>
+<summary>Prompt</summary>
+
+```
+你是一名精通 Blender、Unreal Engine、服装建模和布料物理模拟的资深3D技术美术工程师。
+
+基于上述开源项目，构建一套从服装参考图到3D服装动画的自动化工作流。
+
+要求：
+
+① 分析参考图片，提取服装轮廓、裁片结构、缝合关系和面料特征。
+
+② 使用 Blender Python API 生成可编辑的服装网格，完成缝合、拓扑优化和UV展开。
+
+③ 将服装适配到具有骨骼动画的3D人物，设置碰撞代理和服装固定点。
+
+④ 根据面料类型配置拉伸刚度、弯曲刚度、摩擦力、密度和阻尼。
+
+⑤ 集成 NeDO 进行逐帧物理求解，重点检查人体穿模、多层布料碰撞和极端动作下的稳定性。
+
+⑥ 生成符合参考图的PBR材质，保留布料纹理、褶皱和光泽。
+
+⑦ 先进行低分辨率、短时间模拟，确认效果后再进行高精度求解。
+
+⑧ 输出可编辑的 Blender 工程、服装模型、材质贴图和 Alembic 动画缓存，并验证 UE5 导入效果。
+
+⑨ 优先复用现有开源实现，不要从零编写物理求解器。每个阶段必须实际运行、截图验收，禁止用预制动画伪造物理模拟结果。
+
+最终制作一段10秒、60 FPS的3D人物服装展示动画。
+
+```
+
+</details>
+
+Replies: @taowang06 pointed out that all four projects seem to cover only the physics step and asked how the flat patterns and seams would be generated. @bashengshi and @ssssmwa8 likewise said deriving patterns and seams from a design image is likely the harder step. @pixyz2026 and @yangyuanpeng2 asked whether it runs on an ordinary computer.
+Related entries by other makers: [blender-skills](#blender-skills) and [blender-skills (arjun988)](#blender-skills-arjun988), agent skills for modeling in Blender; [react-three-rapier](#react-three-rapier), another 3D physics tool, for the web; and [TRELLIS.3](#trellis3), which generates 3D geometry from images. Not tested.
+
 ### [blender-skills (arjun988)](https://github.com/arjun988/blender-skills)
 `status: watching` · `tags: agent-skill, blender, 3d, modeling, mcp, cursor, claude-code, codex` · added 2026-11
 
